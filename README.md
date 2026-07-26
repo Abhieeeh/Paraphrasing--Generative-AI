@@ -37,7 +37,7 @@ pip install torch transformers sentence-transformers rouge-score scikit-learn
 
 1. Clone or navigate to the repository directory:
    ```bash
-   cd "Praphrasing Model"
+   cd "Paraphrasing Model"
    ```
 2. Launch Jupyter Notebook or open the project folder in VS Code / Google Colab.
 3. Open [ParaphrasingModel.ipynb](file:///c:/Users/Abhishek%20k/codes%20learning/projects/weather%20website/Praphrasing%20Model/ParaphrasingModel.ipynb).
